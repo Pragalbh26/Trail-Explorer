@@ -1,0 +1,15 @@
+@"
+venv/
+**/venv/
+node_modules/
+**/node_modules/
+.env
+dist/
+__pycache__/
+*.pyc
+*.pt
+*.pth
+*.onnx
+*.zip
+"@ | Set-Content -Encoding ascii .gitignore
+hazard_dataset/

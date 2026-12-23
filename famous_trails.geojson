@@ -1,0 +1,20 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Half Dome Trail (Test Segment)"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [-119.5332, 37.7346],
+          [-119.5312, 37.7366],
+          [-119.5292, 37.7406],
+          [-119.5272, 37.7426]
+        ]
+      }
+    }
+  ]
+}
